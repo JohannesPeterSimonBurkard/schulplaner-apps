@@ -1,16 +1,16 @@
 {
   "apps": {
     "notes-windows": {
-      "fassung": "29.114.1",
-      "url": "https://github.com/JohannesPeterSimonBurkard/schulplaner-apps/releases/download/v29.114.1/Notes-Windows.exe",
-      "sha256": "8c21d35262492d94052b29dc05eb6ae60f17e646f9cee7d18d23a80fe8cb5d72",
-      "bytes": 6987188
+      "fassung": "29.115.0",
+      "url": "https://github.com/JohannesPeterSimonBurkard/schulplaner-apps/releases/download/v29.115.0/Notes-Windows.exe",
+      "sha256": "3d5e1748a8e7d4fe42d957ff2eef55d2d26ea344ab9604028bd4c3f2530ae6de",
+      "bytes": 6981453
     },
     "notes-android": {
-      "fassung": "29.114.1",
-      "url": "https://github.com/JohannesPeterSimonBurkard/schulplaner-apps/releases/download/v29.114.1/Notes-Android.apk",
-      "sha256": "e792a3a7d83aada4b840469fead0e06f7a7a55c9f63a5a6479711d8ce6fa2ab4",
-      "bytes": 8660355
+      "fassung": "29.115.0",
+      "url": "https://github.com/JohannesPeterSimonBurkard/schulplaner-apps/releases/download/v29.115.0/Notes-Android.apk",
+      "sha256": "cc0de50c8bf9b93f423aeaf29542a6cd1fa66e5e037c68eecd11f7419f74079e",
+      "bytes": 8643974
     }
   }
 }
